@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beranda — PT. Govasma Solagracya Baba</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="container nav">
+    <div class="brand"><span class="logo">GS</span> PT. Govasma Solagracya Baba</div>
+    <nav class="menu">
+      <a href="index" class="active">Beranda</a>
+      <a href="profil">Profil</a>
+      <a href="layanan">Layanan</a>
+      <a href="kegiatan">Kegiatan</a>
+      <a href="galeri">Galeri</a>
+      <a href="kontak">Kontak</a>
+    </nav>
+    <a class="btn btn-outline btn-sm" href="login">Login Internal</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>PT. Govasma Solagracya Baba</h1>
+    <p>Mitra usaha yang dapat dipercaya dan terus berkembang — berperan aktif meningkatkan perekonomian bangsa dan penyerapan tenaga kerja.</p>
+    <a class="btn btn-primary" href="profil">Kenali Perusahaan Kami</a>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <h2>Tentang Perusahaan</h2>
+    <p class="sub">Informasi resmi mengenai PT. Govasma Solagracya Baba.</p>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Profil Singkat</h3>
+        <p data-bind="deskripsi">–</p>
+      </div>
+      <div class="card">
+        <h3>Alamat</h3>
+        <p data-bind="alamat">–</p>
+        <p class="muted" style="margin-top:10px">Email: <span data-bind="kontak_email"></span><br>Telepon: <span data-bind="kontak_telepon"></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" style="background:#fff">
+  <div class="container">
+    <h2>Layanan Utama</h2>
+    <p class="sub">Ruang lingkup layanan yang kami sediakan bagi mitra dan konsumen.</p>
+    <div class="grid grid-3" id="layanan-grid"></div>
+  </div>
+</section>
+
+<footer style="background:var(--primary-dark);color:#cdd9f5;padding:26px 0;text-align:center;font-size:.9rem">
+  <div class="container">
+    &copy; 2026 PT. Govasma Solagracya Baba &mdash; Sistem Informasi Company Profile &amp; Pengelolaan Data Konsumen.
+  </div>
+</footer>
+<script src="js/public.js"></script>
+</body>
+</html>

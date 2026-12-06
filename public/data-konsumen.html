@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Konsumen — PT. Govasma Solagracya Baba</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><span class="logo">GS</span> Govasma SI</div>
+    <a href="dashboard">Dashboard</a>
+    <a href="data-konsumen" class="active">Data Konsumen</a>
+    <a href="#" id="btn-logout">Logout</a>
+  </aside>
+  <main class="main">
+    <h1>Pengelolaan Data Konsumen</h1>
+    <p class="muted" id="count-info">Memuat…</p>
+    <div id="page-alert" class="alert"></div>
+
+    <div class="toolbar">
+      <input type="text" id="search" placeholder="Cari berdasarkan nama atau nomor HP…">
+      <button class="btn btn-primary" id="btn-tambah">+ Tambah Data</button>
+    </div>
+
+    <div style="overflow-x:auto">
+      <table class="data">
+        <thead>
+          <tr>
+            <th style="width:60px">No</th>
+            <th>Nama</th>
+            <th>Nomor HP</th>
+            <th>Email</th>
+            <th>Alamat</th>
+            <th>Kantor</th>
+            <th>Catatan</th>
+            <th style="width:150px">Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="konsumen-tbody"><tr><td colspan="8" class="muted">Memuat…</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="modal" id="modal">
+      <div class="form-card">
+        <h1 id="modal-title">Tambah Data Konsumen</h1>
+        <div id="modal-alert" class="alert"></div>
+        <form id="konsumen-form">
+          <label for="f-nama">Nama *</label>
+          <input type="text" id="f-nama" required>
+          <label for="f-hp">Nomor HP *</label>
+          <input type="text" id="f-hp" required>
+          <label for="f-email">Email</label>
+          <input type="email" id="f-email">
+          <label for="f-alamat">Alamat</label>
+          <input type="text" id="f-alamat">
+          <label for="f-kantor">Kantor</label>
+          <input type="text" id="f-kantor">
+          <label for="f-catatan">Catatan</label>
+          <textarea id="f-catatan" rows="3"></textarea>
+          <button type="submit" class="btn btn-primary" style="width:100%;margin-top:18px">Simpan</button>
+          <button type="button" id="btn-cancel" class="btn btn-outline" style="width:100%;margin-top:8px">Batal</button>
+        </form>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="js/konsumen.js"></script>
+</body>
+</html>

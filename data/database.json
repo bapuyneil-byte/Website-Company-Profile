@@ -1,0 +1,89 @@
+{
+  "users": [
+    {
+      "id_user": "10f2ba4a-fdab-444c-82d0-9471420cb050",
+      "username": "admin",
+      "nama": "Administrator",
+      "email": "admin@govasma.co.id",
+      "password_salt": "3a487e60ef89b086ccc7f36652235ac4",
+      "password_hash": "6418ac3d836a60c73bc264fb2d3d708e3f214e675bd858f9a68b4d198f2dfd40b0d4e1ccc418a9f494b40904cced1fc5f277b29d267bbb03042ca2243a093ee7",
+      "role": "admin",
+      "created_at": "2026-12-06T09:19:44.955Z"
+    },
+    {
+      "id_user": "b74e6215-7a1d-432e-83fe-8c8b91f8a012",
+      "username": "marketing",
+      "nama": "Marketing Officer",
+      "email": "marketing@govasma.co.id",
+      "password_salt": "c5470c758f3251b144f593ea6b10c408",
+      "password_hash": "0355e6e8c04df7451ab9eb93ab8268ef0911eb85430d0b5cab9583913009bb8262915964d3f1871cb4883adb6c5a5c3198c31138cf334b5319a839d6e540f56d",
+      "role": "marketing",
+      "created_at": "2026-12-06T09:19:45.055Z"
+    },
+    {
+      "id_user": "1aed8a96-471c-47c3-8f18-86b6e58b0f93",
+      "username": "dataadmin",
+      "nama": "Data Administrator",
+      "email": "dataadmin@govasma.co.id",
+      "password_salt": "deb29fc85e046fbcb0700e51cff012ef",
+      "password_hash": "89698715f0b80e817fa81f622239116a6edee3347fcdfaf3425b956674d76f2c3e50c3cda32d786436b5666f7b525ac0c2096093533d52dcc228b66e54872752",
+      "role": "user_internal",
+      "created_at": "2026-12-06T09:19:45.119Z"
+    }
+  ],
+  "konsumen": [],
+  "company_profile": {
+    "nama_perusahaan": "PT. Govasma Solagracya Baba",
+    "deskripsi": "PT. Govasma Solagracya Baba merupakan perusahaan yang berkomitmen menjadi mitra usaha yang dapat dipercaya dan terus berkembang, dengan peran aktif meningkatkan perekonomian bangsa dan penyerapan tenaga kerja.",
+    "alamat": "Kavling Citra Pelamunan Indah, Jl. Yudistira 17C, No. 4",
+    "visi": "Menjadikan PT. Govasma Solagracya Baba yang dapat dipercaya dan terus berkembang.",
+    "misi": [
+      "Berperan aktif meningkatkan perekonomian bangsa.",
+      "Berperan aktif meningkatkan penyerapan tenaga kerja."
+    ],
+    "layanan": [
+      {
+        "judul": "Solusi Sumber Daya Usaha",
+        "deskripsi": "Dukungan penyediaan sumber daya untuk mendukung kelancaran kegiatan usaha mitra."
+      },
+      {
+        "judul": "Kemitraan dan Distribusi",
+        "deskripsi": "Jaringan kemitraan yang luas untuk mendukung distribusi dan perkembangan usaha."
+      },
+      {
+        "judul": "Pengelolaan Data Mitra",
+        "deskripsi": "Pencatatan dan pengelolaan data mitra/konsumen secara terstruktur dan aman."
+      }
+    ],
+    "kegiatan": [
+      {
+        "judul": "Sosialisasi Program Kemitraan",
+        "deskripsi": "Sosialisasi program kemitraan kepada calon mitra di wilayah Serang dan sekitarnya.",
+        "tanggal": "2026-10-12"
+      },
+      {
+        "judul": "Pelatihan Pengelolaan Data",
+        "deskripsi": "Pelatihan pencatatan dan pengelolaan data konsumen bagi staf internal perusahaan.",
+        "tanggal": "2026-11-03"
+      }
+    ],
+    "galeri": [
+      {
+        "judul": "Kantor PT. Govasma Solagracya Baba",
+        "url": "img/galeri-fasilitas.svg"
+      },
+      {
+        "judul": "Kegiatan Sosialisasi Kemitraan",
+        "url": "img/galeri-kegiatan.svg"
+      },
+      {
+        "judul": "Tim Operator Internal",
+        "url": "img/galeri-tim.svg"
+      }
+    ],
+    "kontak_email": "kontak@govasma.co.id",
+    "kontak_telepon": "(0254) 000-0000"
+  },
+  "log_aktivitas": [],
+  "counter_konsumen": 0
+}

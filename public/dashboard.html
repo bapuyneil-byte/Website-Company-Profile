@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard Internal — PT. Govasma Solagracya Baba</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><span class="logo">GS</span> Govasma SI</div>
+    <a href="dashboard" class="active">Dashboard</a>
+    <a href="data-konsumen" id="link-konsumen">Data Konsumen</a>
+    <a href="#" id="btn-logout">Logout</a>
+  </aside>
+  <main class="main">
+    <h1>Dashboard Internal</h1>
+    <p class="muted">Selamat datang, <strong id="user-name">–</strong> &mdash; <span id="user-role">–</span></p>
+
+    <div class="stat-grid">
+      <div class="stat"><div class="num" id="stat-total">–</div><div class="lbl">Total Data Konsumen</div></div>
+      <div class="stat"><div class="num" id="stat-max">–</div><div class="lbl">Batas Ruang Lingkup</div></div>
+      <div class="stat"><div class="num" id="stat-baru">–</div><div class="lbl">Konsumen Baru (7 hari)</div></div>
+      <div class="stat"><div class="num" id="stat-update">–</div><div class="lbl">Diperbarui (7 hari)</div></div>
+    </div>
+
+    <div class="card" id="card-konsumen" style="margin-bottom:20px">
+      <h3>Pengelolaan Data Konsumen</h3>
+      <p class="muted">Kelola pencatatan, pencarian, peninjauan, pembaruan, dan penghapusan data konsumen melalui menu <a href="data-konsumen">Data Konsumen</a></p>
+    </div>
+
+    <div class="card" id="card-log">
+      <h3>Log Aktivitas (50 terakhir)</h3>
+      <p class="muted">Catatan aktivitas pengguna sistem.</p>
+      <div style="overflow-x:auto;margin-top:12px">
+        <table class="data">
+          <thead><tr><th style="width:170px">Waktu</th><th style="width:120px">Pengguna</th><th>Aktivitas</th></tr></thead>
+          <tbody id="log-tbody"><tr><td colspan="3" class="muted">Memuat…</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

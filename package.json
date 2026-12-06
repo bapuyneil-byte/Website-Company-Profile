@@ -1,0 +1,10 @@
+{
+  "name": "sistem-informasi-govasma",
+  "version": "1.0.0",
+  "description": "Sistem Informasi Company Profile dan Pengelolaan Data Konsumen Berbasis Website - PT. Govasma Solagracya Baba",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "license": "MIT"
+}
